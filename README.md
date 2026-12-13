@@ -7,9 +7,9 @@ C++17 project that computes, on the same undirected weighted campus graph:
 
 ## Team members
 
-* TODO: full name 1
-* TODO: full name 2
-* TODO: full name 3 (if any)
+* יובל מיטרני
+* סאלח גבר
+* אילי ספורמס
 
 ## Files
 
